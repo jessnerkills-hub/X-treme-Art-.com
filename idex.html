@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xpress Arte - Stickers Automotrices</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0f0f0f;
+      color: #f5f5f5;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff0000, #ff6600);
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Productos */
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 0.5rem 0;
+      color: #ff6600;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff0000;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #ff6600;
+    }
+
+    /* Formulario */
+    .formulario {
+      padding: 2rem;
+      background: #1a1a1a;
+      border-radius: 12px;
+      margin: 2rem;
+    }
+
+    .formulario h2 {
+      color: #ff6600;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .formulario form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .formulario input, .formulario textarea {
+      padding: 0.8rem;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    .formulario button {
+      background: #ff0000;
+      color: white;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .formulario button:hover {
+      background: #ff6600;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      margin: 0.3rem 0;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #ff6600;
+      text-decoration: none;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: #1a1a1a;
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 400px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+
+    .modal-content h3 {
+      color: #ff6600;
+      margin-bottom: 1rem;
+    }
+
+    .close {
+      color: #ff0000;
+      float: right;
+      font-size: 1.5rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .close:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+    <h1>Xpress Arte</h1>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#pagos">Pagos</a>
+    </nav>
+  </header>
+
+  <!-- Productos -->
+  <section id="productos" class="productos">
+    <div class="card">
+      <img src="sticker1.png" alt="Sticker tuning 1">
+      <h3>Sticker Tuning 1</h3>
+      <p>$120 MXN</p>
+      <a href="https://wa.me/5616021651?text=Hola%20quiero%20comprar%20el%20Sticker%20Tuning%201" class="btn">Comprar</a>
+    </div>
+    <div class="card">
+      <img src="sticker2.png" alt="Sticker tuning 2">
+      <h3>Sticker Tuning 2</h3>
+      <p>$150 MXN</p>
+      <a href="https://wa.me/5616021651?text=Hola%20quiero%20comprar%20el%20Sticker%20Tuning%202" class="btn">Comprar</a>
+    </div>
+    <div class="card">
+      <img src="sticker3.png" alt="Sticker tuning 3">
+      <h3>Sticker Tuning 3</h3>
+      <p>$100 MXN</p>
+      <a href="https://wa.me/5616021651?text=Hola%20quiero%20comprar%20el%20Sticker%20Tuning%203" class="btn">Comprar</a>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section id="contacto" class="formulario">
+    <h2>Contáctanos</h2>
+    <form action="mailto:tu_correo@example.com" method="POST" enctype="text/plain">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo" required>
+      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Pagos -->
+  <section id="pagos" class="formulario">
+    <h2>Opciones de Pago</h2>
+    <p style="text-align:center;">Elige tu método de pago favorito:</p>
+    <div style="text-align:center;">
+      <!-- PayPal -->
+      <a href="https://www.paypal.me/TUUSUARIO" target="_blank" class="btn">Pagar con PayPal</a>
+      <!-- Transferencia bancaria con modal -->
+      <button class="btn" onclick="document.getElementById('modal').style.display='flex'">Transferencia Bancaria</button>
+      <!-- WhatsApp directo -->
+      <a href="https://wa.me/5616021651?text=Hola,%20quiero%20más%20información%20sobre%20los%20pagos" class="btn">Hablar por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Modal de Transferencia -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="document.getElementById('modal').style.display='none'">&times;</span>
+      <h3>Datos Bancarios</h3>
+      <p><strong>Banco:</strong> BBVA</p>
+      <p><strong>Cuenta:</strong> 1234 5678 9012 3456</p>
+      <p><strong>CLABE:</strong> 012345678901234567</p>
+      <p><strong>Beneficiario:</strong> Xpress Arte</p>
+      <button class="btn" onclick="copiarDatos()">📋 Copiar datos</button>
+      <p id="copiado" style="color:lightgreen; display:none;">✅ Datos copiados</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>📍 Huehuetoca, México</p>
+    <p>📱 WhatsApp: <a href="https://wa.me/5616021651">56 1602 1651</a></p>
+    <p>&copy; 2025 Xpress Arte - Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Cerrar modal al hacer clic fuera
+    window.onclick = function(event) {
+      const modal = document.getElementById('modal');
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+
+    // Función para copiar los datos
+    function copiarDatos() {
+      const texto = "Banco: BBVA\nCuenta: 1234 5678 9012 3456\nCLABE: 012345678901234567\nBeneficiario: Xpress Arte";
+      navigator.clipboard.writeText(texto).then(() => {
+        document.getElementById("copiado").style.display = "block";
+        setTimeout(() => {
+          document.getElementById("copiado").style.display = "none";
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
